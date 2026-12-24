@@ -1,0 +1,9 @@
+merge_protections_settings:
+  auto_merge_conditions:
+    - label = db146-release
+
+queue_rules:
+  - name: db146default
+    queue_conditions:
+      - label = db146-release
+    merge_conditions: []
